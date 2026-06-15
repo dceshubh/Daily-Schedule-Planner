@@ -1,8 +1,10 @@
 # Daily Schedule Planner
 
-An intelligent, voice-first daily planning companion that turns natural language (text or speech) into a beautiful, conflict-aware, interactive calendar — with smart categorization, real-time status tracking, rescheduling flows, and deep productivity analytics.
+**Voice or text → a schedule that actually follows what you said.**
 
-Built for high-agency builders transitioning into ML/AI engineering roles (or anyone who wants ruthless clarity on where their time actually goes).
+An intelligent daily planner that respects your exact times and wording while adding just the right amount of structure. Speak or type your day naturally, get precise blocks with intelligent categorization, handle conflicts gracefully, and deeply understand where your time is going with a rich Analysis dashboard.
+
+Built by a Sr. SDE transitioning to MLE — designed for people who take their time (and their learning) seriously.
 
 ## Core Philosophy
 
